@@ -1,0 +1,20 @@
+# File mô hình và dữ liệu lớn (tải từ Google Drive, xem Readme.md)
+models/
+*.pkl
+*.pkl.gz
+final_vn_aqi_hourly_dataset.csv
+openweather_air_pollution.csv
+nasa_power_hourly.csv
+
+# Khóa API và cấu hình cá nhân
+.env
+*.key
+
+# File tạm của Python, Jupyter và hệ điều hành
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+Thumbs.db
+.DS_Store

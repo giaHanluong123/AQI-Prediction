@@ -1,0 +1,8 @@
+dash>=2.17
+dash-bootstrap-components>=1.6
+dash-leaflet>=1.0
+plotly>=5.20
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+xgboost>=2.0
